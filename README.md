@@ -35,6 +35,8 @@
   
 - **[Time-Series Forecasting of Carbon Monoxide and Nitrogen Dioxide Levels](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Time-Series%20Forecasting%20of%20Carbon%20Monoxide%20and%20Nitrogen%20Dioxide%20Levels)** — A time-series forecasting project to predict future CO and NO₂ concentrations for air quality monitoring. Includes temporal analysis, SARIMAX, Prophet, and LSTM models, hyperparameter tuning, and 14-day forecasting. **(Best Models: SARIMAX for CO | LSTM for NO₂)**
 
+- - **[HouseIQ: AI-Powered House Price Predictor](https://github.com/roy-21/HomeValueAI)** — An end-to-end house price prediction system built on the Ames Housing Dataset, featuring advanced feature engineering, Optuna-based hyperparameter tuning, and a 2-level stacking ensemble of six machine learning models. Deployed as a Flask web application with a REST API. **(Stacking Ensemble | 5-Fold CV RMSLE: 0.11142 | Flask | XGBoost | LightGBM | CatBoost)**
+
 
 ### Deep Learning
 
