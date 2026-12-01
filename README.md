@@ -36,7 +36,9 @@
 - **[Time-Series Forecasting of Carbon Monoxide and Nitrogen Dioxide Levels](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Time-Series%20Forecasting%20of%20Carbon%20Monoxide%20and%20Nitrogen%20Dioxide%20Levels)** — A time-series forecasting project to predict future CO and NO₂ concentrations for air quality monitoring. Includes temporal analysis, SARIMAX, Prophet, and LSTM models, hyperparameter tuning, and 14-day forecasting. **(Best Models: SARIMAX for CO | LSTM for NO₂)**
 
 
+### Deep Learning
 
+- **[Student Pass/Fail Prediction using MLP](https://github.com/roy-21/Assignment-on-Multilayer-Perceptron-Neural-Networks)** — A neural network-based binary classification project to predict student pass/fail outcomes using academic performance indicators. Implements a multilayer perceptron (MLP) with two hidden layers, feature normalization, model training, and performance evaluation. **(Python | Scikit-learn | MLP | Deep Learning)**
 
 
 ### NLP & Speech AI
