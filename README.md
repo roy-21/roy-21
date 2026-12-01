@@ -43,7 +43,7 @@
 
 ### NLP & Speech AI
 
-- **[BUET-CSE-Fest-2026](https://github.com/AdilShamim8/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
+- **[BUET-CSE-Fest-2026](https://github.com/roy-21/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
 
 - **[aiquest - Bangla Sentiment Analysis Competition](https://github.com/roy-21/aiquest---Bangla-Sentiment-Analysis-Competition)** ⭐ — Develop a machine learning model that can accurately classify Bangla text as having positive, negative, or neutral sentiment. (Private Leaderboard Rank #1)
 
