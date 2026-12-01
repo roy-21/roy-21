@@ -40,6 +40,7 @@
 
 - **[Student Pass/Fail Prediction using MLP](https://github.com/roy-21/Assignment-on-Multilayer-Perceptron-Neural-Networks)** — A neural network-based binary classification project to predict student pass/fail outcomes using academic performance indicators. Implements a multilayer perceptron (MLP) with two hidden layers, feature normalization, model training, and performance evaluation. **(Python | Scikit-learn | MLP | Deep Learning)**
 
+- **[Fashion Forward: CNN Product Classifier](https://github.com/roy-21/Fashion-Forward-Cnn-Product-Classifier)** — An AI-powered image classification system that uses a Convolutional Neural Network (CNN) to categorize clothing items from the FashionMNIST dataset into 10 fashion classes. **(PyTorch | CNN | Computer Vision | FashionMNIST)**
 
 ### NLP & Speech AI
 
