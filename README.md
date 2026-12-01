@@ -49,13 +49,15 @@
 
 
 
-### [**beginner-python-projects**](https://github.com/roy-21/beginner-python-projects)
+### Beginner Python Projects
 
 - **[CLI Login Manager](https://github.com/roy-21/beginner-python-projects/blob/main/CLI%20Login%20Manager.py)** — A command-line login manager built with Python.
 - **[Login System](https://github.com/roy-21/beginner-python-projects/blob/main/Login%20System.py)** — A simple user registration and login system with password validation.
 - **[Python Mail Generator](https://github.com/roy-21/beginner-python-projects/blob/main/Python%20Mail%20Generator%20Mini%20Project.py)** — Automatically generates formatted emails using Python.
 - **[Student Report Card Generator](https://github.com/roy-21/beginner-python-projects/blob/main/Student%20Report%20Card%20Generator.py)** — Calculates total marks, average, and grades to generate student report cards.
 - **[Python Contact Manager](https://github.com/roy-21/beginner-python-projects/blob/main/python%20contact%20manager.py)** — Add, search, delete, and manage contacts.
+
+- **[Smart Password Security System](https://github.com/roy-21/Smart-Password-Security-System)** — A Python-based password security and validation system featuring password strength detection, secure hidden input, confirmation checks, duplicate password prevention, attempt limits, and file-based password storage and logging. **(Python | Regular Expressions | File Handling | Modular Programming)**
 
 
 ### R Programming
