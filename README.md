@@ -76,6 +76,8 @@
 
 - **[HackerRank R Programming Intermediate Solutions](https://github.com/roy-21/-Hackerrank-R-Programing-Intermediate-Solutions-With-Certification)** — A collection of intermediate-level R programming solutions featuring real-world data analysis tasks, including mortgage market competitiveness analysis and revenue potential forecasting for the top two Emirates. Demonstrates data cleaning, aggregation, metric building, and business insight extraction using R and dplyr.
 
+- **[R Programming](https://github.com/roy-21/R---programming)** — A collection of R programming concepts and practice examples covering statistical computing, data analysis, data manipulation, and visualization. **(R | Statistical Computing | Data Analysis | Data Visualization)**
+
 <p>
   <b>Let's build something meaningful with data & AI. 🚀</b>
 </p>
