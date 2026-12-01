@@ -25,6 +25,34 @@
 </p>
 
 ---
+## Featured Projects
+### Machine Learning 
+- **[Machine_Learning_Housing_Corp](https://github.com/AdilShamim8/Machine_Learning_Housing_Corp)** — California housing value prediction benchmarked across multiple ML approaches
+
+
+
+
+
+
+### NLP & Speech AI
+
+- **[BUET-CSE-Fest-2026](https://github.com/AdilShamim8/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
+
+- **[aiquest - Bangla Sentiment Analysis Competition](https://github.com/roy-21/aiquest---Bangla-Sentiment-Analysis-Competition)** ⭐ — Develop a machine learning model that can accurately classify Bangla text as having positive, negative, or neutral sentiment. (Private Leaderboard Rank #1)
+
+
+
+
+
+### [**beginner-python-projects**](https://github.com/roy-21/beginner-python-projects)
+
+- **[CLI Login Manager](https://github.com/roy-21/beginner-python-projects/blob/main/CLI%20Login%20Manager.py)** — A command-line login manager built with Python.
+- **[Login System](https://github.com/roy-21/beginner-python-projects/blob/main/Login%20System.py)** — A simple user registration and login system with password validation.
+- **[Python Mail Generator](https://github.com/roy-21/beginner-python-projects/blob/main/Python%20Mail%20Generator%20Mini%20Project.py)** — Automatically generates formatted emails using Python.
+- **[Student Report Card Generator](https://github.com/roy-21/beginner-python-projects/blob/main/Student%20Report%20Card%20Generator.py)** — Calculates total marks, average, and grades to generate student report cards.
+- **[Python Contact Manager](https://github.com/roy-21/beginner-python-projects/blob/main/python%20contact%20manager.py)** — Add, search, delete, and manage contacts.
+
+
 
 
 <p>
