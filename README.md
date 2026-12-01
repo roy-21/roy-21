@@ -32,7 +32,8 @@
 - **[Predicting Customer Credit Mix](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Predicting%20Customer%20Credit%20Mix)** — An end-to-end machine learning project to predict customer credit mix (Bad, Standard, Good) using banking and financial data. Includes data preprocessing, EDA, model training, hyperparameter tuning, cross-validation, and business insights. **(XGBoost | Macro F1-Score: ~0.95 | ROC-AUC: ~0.99)**
 
 - **[Amazon Product Review Sentiment Analysis](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Sentiment%20Analysis%20on%20Amazon%20Product%20Reviews)** — A machine learning project for binary sentiment classification of Amazon product reviews. Includes text preprocessing, TF-IDF and Word2Vec feature extraction, model comparison, hyperparameter tuning, and evaluation. **(Best Model: Naïve Bayes with TF-IDF | F1-Score: ~0.92 | Accuracy: 90–95%)**
-
+  
+- **[Time-Series Forecasting of Carbon Monoxide and Nitrogen Dioxide Levels](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Time-Series%20Forecasting%20of%20Carbon%20Monoxide%20and%20Nitrogen%20Dioxide%20Levels)** — A time-series forecasting project to predict future CO and NO₂ concentrations for air quality monitoring. Includes temporal analysis, SARIMAX, Prophet, and LSTM models, hyperparameter tuning, and 14-day forecasting. **(Best Models: SARIMAX for CO | LSTM for NO₂)**
 
 
 
