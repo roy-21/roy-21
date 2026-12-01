@@ -58,7 +58,9 @@
 - **[Python Contact Manager](https://github.com/roy-21/beginner-python-projects/blob/main/python%20contact%20manager.py)** — Add, search, delete, and manage contacts.
 
 
+### R Programming
 
+- **[HackerRank R Programming Intermediate Solutions](https://github.com/roy-21/-Hackerrank-R-Programing-Intermediate-Solutions-With-Certification)** — A collection of intermediate-level R programming solutions featuring real-world data analysis tasks, including mortgage market competitiveness analysis and revenue potential forecasting for the top two Emirates. Demonstrates data cleaning, aggregation, metric building, and business insight extraction using R and dplyr.
 
 <p>
   <b>Let's build something meaningful with data & AI. 🚀</b>
