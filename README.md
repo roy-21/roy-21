@@ -48,6 +48,11 @@
 
 - **[aiquest - Bangla Sentiment Analysis Competition](https://github.com/roy-21/aiquest---Bangla-Sentiment-Analysis-Competition)** ⭐ — Develop a machine learning model that can accurately classify Bangla text as having positive, negative, or neutral sentiment. (Private Leaderboard Rank #1)
 
+
+### Computer Vision
+
+- **[VDF: RGB and Pseudo-LiDAR Depth Fusion for Agricultural Object Detection](https://github.com/roy-21/vdf-agricultural-benchmark)** — A reproducible multi-dataset benchmark exploring RGB and pseudo-LiDAR depth fusion for agricultural object detection using a parameter-free Variance-guided Depth Fusion (VDF) method. Evaluated across fruit tree, wheat head, and rice disease datasets to analyze fusion performance at different training data scales. **(Computer Vision | Object Detection | YOLOv8 | MiDaS | Depth Fusion | Research Paper Under Review)**
+
 ### Generative AI & LLM Engineering
 - **[Car-ing is Sharing: LLM Chatbot Prototype](https://github.com/roy-21/Caringis-Sharing-Llm-Chatbot)** — An LLM-powered chatbot prototype for a car sales and rental company, featuring sentiment analysis, English-to-Spanish translation, question answering, and text summarization using pre-trained Hugging Face models. **(Hugging Face Transformers | PyTorch | NLP | LLMs)**
 
