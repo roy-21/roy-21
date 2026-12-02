@@ -83,6 +83,11 @@
 </p>
 
 </div>
+<!-- ===================== FOOTER ===================== -->
+
+<p align="center">
+  <img src="https://vercel.app" alt="Top Languages" />
+</p>
 
 
 <!-- ===================== FOOTER ===================== -->
