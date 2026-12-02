@@ -89,10 +89,11 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=roy-21&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&custom_title=Languages%20I%20Use"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=roy-21&layout=compact&langs_count=10&theme=tokyonight&hide_border=true"
     alt="Most Used Languages"
   />
 </p>
+
 
 
 
