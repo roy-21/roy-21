@@ -82,12 +82,24 @@
   <b>Let's build something meaningful with data & AI. 🚀</b>
 </p>
 
+
+---
+
+## 📊 Most Used Languages
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=roy-21&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&custom_title=Languages%20I%20Use"
+    alt="Most Used Languages"
+  />
+</p>
+
+
+
+
 </div>
 <!-- ===================== FOOTER ===================== -->
 
-<p align="center">
-  <img src="https://vercel.app" alt="Top Languages" />
-</p>
 
 
 <!-- ===================== FOOTER ===================== -->
