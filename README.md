@@ -27,7 +27,6 @@
 ---
 ## Featured Projects
 ### Machine Learning 
-- **[Machine_Learning_Housing_Corp](https://github.com/AdilShamim8/Machine_Learning_Housing_Corp)** — California housing value prediction benchmarked across multiple ML approaches
 
 - **[Predicting Customer Credit Mix](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Predicting%20Customer%20Credit%20Mix)** — An end-to-end machine learning project to predict customer credit mix (Bad, Standard, Good) using banking and financial data. Includes data preprocessing, EDA, model training, hyperparameter tuning, cross-validation, and business insights. **(XGBoost | Macro F1-Score: ~0.95 | ROC-AUC: ~0.99)**
 
