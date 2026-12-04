@@ -62,6 +62,9 @@
 - **[Safe Dhaka — AI-Powered Travel Safety Assistant](https://github.com/roy-21/Safe-Dhaka)** — An AI-powered travel safety assistant designed for Dhaka city, providing intelligent route recommendations, budget-friendly navigation, real-time weather and flood alerts, school route safety checks, and smart departure-time suggestions. Features Bangla and English voice input, hyperlocal Dhaka knowledge, and a multi-layer AI fallback system using Groq (Llama 3.3), Gemini, and a local knowledge base. **(Generative AI | Llama 3.3 | Groq | Gemini | Next.js | TypeScript | Real-Time APIs)**
 
 
+### Power BI Project
+- **[Domino’s Pizza Sales Performance Analysis – Nigeria](https://github.com/roy-21/powerbi-dominos-sales-dashboard)** — A comprehensive Business Intelligence project analyzing Domino’s Pizza Nigeria sales performance through branch-wise revenue, product-level insights, sales target tracking, and one-week revenue forecasting. Developed an interactive Power BI dashboard with DAX measures, data modeling, geospatial analysis, and an executive reporting system. **(Power BI | DAX | Data Analytics | Business Intelligence | Sales Forecasting | KPI Reporting)**
+
 ### Beginner Python Projects
 
 - **[CLI Login Manager](https://github.com/roy-21/beginner-python-projects/blob/main/CLI%20Login%20Manager.py)** — A command-line login manager built with Python.
