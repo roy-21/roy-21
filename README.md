@@ -46,6 +46,8 @@
 
 - **[Fashion Forward: CNN Product Classifier](https://github.com/roy-21/Fashion-Forward-Cnn-Product-Classifier)** — An AI-powered image classification system that uses a Convolutional Neural Network (CNN) to categorize clothing items from the FashionMNIST dataset into 10 fashion classes. **(PyTorch | CNN | Computer Vision | FashionMNIST)**
 
+-  **[Chest X-Ray Pneumonia Detection using EfficientNet-B3](https://github.com/roy-21/Pneumonia-Detection-from-Chest-X-Ray-Images-using-EfficientNet-B3)** — A production-oriented deep learning system for detecting pneumonia from chest X-ray images using EfficientNet-B3 transfer learning and fine-tuning. Includes class imbalance handling, Grad-CAM-based visual explainability, a FastAPI web interface, MLflow experiment tracking, DVC data versioning, and Docker-based deployment with automated CI/CD. **(PyTorch | EfficientNet-B3 | Computer Vision | Grad-CAM | FastAPI | MLflow | DVC | Docker | CI/CD)**
+
 ### NLP & Speech AI
 
 - **[BUET-CSE-Fest-2026](https://github.com/roy-21/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
