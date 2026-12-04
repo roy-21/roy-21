@@ -89,6 +89,8 @@
 
 - **[My Reading List — Personal Virtual Library](https://github.com/roy-21/My-Reading-Book-List)** — A full-stack personal reading portfolio for organizing and showcasing books across data science, technology, philosophy, and Bangla and English fiction. Features genre-based search and filtering, secure admin authentication, shared cloud storage with Upstash Redis, interactive reading analytics, book reviews, and a responsive interface with light and dark themes. **(Next.js | React | TypeScript/JavaScript | Tailwind CSS | Upstash Redis | Recharts | Authentication)**
 
+- **[Sojib Roy — Full-Stack Developer Portfolio](https://github.com/roy-21/Sojib_Roy-Full-Stack-Portfolio)** — A personal portfolio website built with Next.js to showcase professional experience, technical skills, projects, and achievements through a modern, responsive web interface. **(Next.js | React | TypeScript | Tailwind CSS | Web Development)**
+
 <p>
   <b>Let's build something meaningful with data & AI. 🚀</b>
 </p>
