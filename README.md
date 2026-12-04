@@ -85,6 +85,10 @@
 
 - **[R Programming](https://github.com/roy-21/R---programming)** — A collection of R programming concepts and practice examples covering statistical computing, data analysis, data manipulation, and visualization. **(R | Statistical Computing | Data Analysis | Data Visualization)**
 
+### tools & web application
+
+- **[My Reading List — Personal Virtual Library](https://github.com/roy-21/My-Reading-Book-List)** — A full-stack personal reading portfolio for organizing and showcasing books across data science, technology, philosophy, and Bangla and English fiction. Features genre-based search and filtering, secure admin authentication, shared cloud storage with Upstash Redis, interactive reading analytics, book reviews, and a responsive interface with light and dark themes. **(Next.js | React | TypeScript/JavaScript | Tailwind CSS | Upstash Redis | Recharts | Authentication)**
+
 <p>
   <b>Let's build something meaningful with data & AI. 🚀</b>
 </p>
