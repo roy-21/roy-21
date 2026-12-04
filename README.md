@@ -37,6 +37,7 @@
 - **[AI-Powered House Price Predictor](https://github.com/roy-21/HomeValueAI)** — An end-to-end house price prediction system built on the Ames Housing Dataset, featuring advanced feature engineering, Optuna-based hyperparameter tuning, and a 2-level stacking ensemble of six machine learning models. Deployed as a Flask web application with a REST API. **(Stacking Ensemble | 5-Fold CV RMSLE: 0.11142 | Flask | XGBoost | LightGBM | CatBoost)**
 
 -  **[Diabetes Prediction System](https://github.com/roy-21/Diabetes-prediction-system)** — A production-ready, full-stack AI platform for diabetes risk prediction using XGBoost, LightGBM, and TabNet. Features SHAP-based model explainability, automated data drift detection with Evidently AI, a FastAPI backend, React frontend, and Docker-based deployment. **(Ensemble Learning | Deep Learning | SHAP | MLOps | FastAPI | React | Docker)**
+-  **[Warranty Claims Fraud Prediction](https://github.com/roy-21/Warranty-Claims-Fraud-Prediction)** — An end-to-end machine learning pipeline for detecting fraudulent warranty claims in consumer electronics. Implements domain-specific feature engineering, leakage-free preprocessing, SMOTE-based class imbalance handling, and XGBoost/LightGBM model benchmarking. Uses SHAP for model explainability and cost-sensitive threshold optimization, achieving **66.7% fraud detection recall** on the test set. **(Python | Scikit-learn | XGBoost | LightGBM | SMOTE | SHAP | Explainable AI)**
 
 
 ### Deep Learning
