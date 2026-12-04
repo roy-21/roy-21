@@ -59,6 +59,8 @@
 
 - **[VDF: RGB and Pseudo-LiDAR Depth Fusion for Agricultural Object Detection](https://github.com/roy-21/vdf-agricultural-benchmark)** — A reproducible multi-dataset benchmark exploring RGB and pseudo-LiDAR depth fusion for agricultural object detection using a parameter-free Variance-guided Depth Fusion (VDF) method. Evaluated across fruit tree, wheat head, and rice disease datasets to analyze fusion performance at different training data scales. **(Computer Vision | Object Detection | YOLOv8 | MiDaS | Depth Fusion | Research Paper Under Review)**
 
+-  **[Real vs. AI-Generated Image Detector](https://github.com/roy-21/ai-image-detector)** — An experimental deep learning project that distinguishes real images from AI-generated images using EfficientNet-B0, with ongoing investigations into CLIP/DINOv3 feature representations and model robustness. Achieved **98.25% test accuracy** on the 20,000-image CIFAKE test set in the baseline experiment, while identifying grayscale-related dataset bias that requires further mitigation. **(PyTorch | EfficientNet-B0 | Computer Vision | Image Classification | Explainable AI | CLIP | DINOv3)**
+
 ### Generative AI & LLM Engineering
 - **[Car-ing is Sharing: LLM Chatbot Prototype](https://github.com/roy-21/Caringis-Sharing-Llm-Chatbot)** — An LLM-powered chatbot prototype for a car sales and rental company, featuring sentiment analysis, English-to-Spanish translation, question answering, and text summarization using pre-trained Hugging Face models. **(Hugging Face Transformers | PyTorch | NLP | LLMs)**
 
