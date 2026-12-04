@@ -59,6 +59,8 @@
 ### Generative AI & LLM Engineering
 - **[Car-ing is Sharing: LLM Chatbot Prototype](https://github.com/roy-21/Caringis-Sharing-Llm-Chatbot)** — An LLM-powered chatbot prototype for a car sales and rental company, featuring sentiment analysis, English-to-Spanish translation, question answering, and text summarization using pre-trained Hugging Face models. **(Hugging Face Transformers | PyTorch | NLP | LLMs)**
 
+- **[Safe Dhaka — AI-Powered Travel Safety Assistant](https://github.com/roy-21/Safe-Dhaka)** — An AI-powered travel safety assistant designed for Dhaka city, providing intelligent route recommendations, budget-friendly navigation, real-time weather and flood alerts, school route safety checks, and smart departure-time suggestions. Features Bangla and English voice input, hyperlocal Dhaka knowledge, and a multi-layer AI fallback system using Groq (Llama 3.3), Gemini, and a local knowledge base. **(Generative AI | Llama 3.3 | Groq | Gemini | Next.js | TypeScript | Real-Time APIs)**
+
 
 ### Beginner Python Projects
 
