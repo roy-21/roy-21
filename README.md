@@ -48,6 +48,8 @@
 
 -  **[Chest X-Ray Pneumonia Detection using EfficientNet-B3](https://github.com/roy-21/Pneumonia-Detection-from-Chest-X-Ray-Images-using-EfficientNet-B3)** — A production-oriented deep learning system for detecting pneumonia from chest X-ray images using EfficientNet-B3 transfer learning and fine-tuning. Includes class imbalance handling, Grad-CAM-based visual explainability, a FastAPI web interface, MLflow experiment tracking, DVC data versioning, and Docker-based deployment with automated CI/CD. **(PyTorch | EfficientNet-B3 | Computer Vision | Grad-CAM | FastAPI | MLflow | DVC | Docker | CI/CD)**
 
+-  **[Inductive Spatio-Temporal Graph Neural Networks for Next-Day Station Temperature Forecasting in Bangladesh](https://github.com/roy-21/-Inductive-Spatio-Temporal-GNN-Bangladesh)** — A research-focused deep learning project that forecasts next-day mean temperatures across 35 Bangladesh Meteorological Department (BMD) stations using an inductive Spatio-Temporal Graph Neural Network (ST-GNN). Combines geographic distance graphs, coordinate-learned spatial relationships, masked-node training, and probabilistic forecasting to support predictions at previously unseen weather stations. Achieved **0.743°C MAE**, outperforming seven benchmark models, with **14.7% improvement over persistence** on the 2013–2023 test period. **(PyTorch | Graph Neural Networks | Spatio-Temporal Forecasting | Time-Series Analysis | Probabilistic Forecasting | Research Paper Under Review)**
+
 ### NLP & Speech AI
 
 - **[BUET-CSE-Fest-2026](https://github.com/roy-21/BUET-CSE-Fest-2026)** ⭐ — Bengali ASR and speaker diarization systems built for BUET CSE Fest 2026 — private WER 0.37967 (Rank #28), private DER 0.28625 (Rank #19)
