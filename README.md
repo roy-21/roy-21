@@ -36,6 +36,8 @@
 
 - **[Time-Series Forecasting of CO and NO₂ Levels](https://github.com/roy-21/aiquest-ml-final-assignment/tree/main/Time-Series%20Forecasting%20of%20Carbon%20Monoxide%20and%20Nitrogen%20Dioxide%20Levels)** — Air quality forecasting using SARIMAX, Prophet, and LSTM with 14-day predictions.
 
+- ⭐ **[Dhaka Air Quality Forecasting](https://github.com/roy-21/dhaka-air-quality-forecasting)** — Next-day PM2.5 forecasting from 12 years of hourly station data, comparing Linear Regression, LightGBM, and LSTM with a time-based split, SHAP explainability, and a [live Flask web app](https://dhaka-air-quality-forecasting.vercel.app). **(MAE: 17.4 µg/m³ | 15% Improvement over Persistence | LightGBM | Flask)**
+
 - ⭐ **[AI-Powered House Price Predictor](https://github.com/roy-21/HomeValueAI)** — Advanced house price prediction using feature engineering, Optuna optimization, and a two-level stacking ensemble of six ML models. **(5-Fold CV RMSLE: 0.11142 | Flask | XGBoost | LightGBM | CatBoost)**
 
 - ⭐ **[Diabetes Prediction System](https://github.com/roy-21/Diabetes-prediction-system)** — Production-oriented full-stack ML platform featuring ensemble learning, SHAP explainability, automated data drift monitoring, FastAPI, React, and Docker. **(XGBoost | LightGBM | TabNet | MLOps)**
@@ -127,4 +129,3 @@
 
 
 <!-- ===================== FOOTER ===================== -->
-
